@@ -38,3 +38,4 @@ Un futura página permitirá actualizar los datos anteriores, junto con otros da
 
 - [ ] [Crear proyecto, modelo JPA Usuario y UsuarioRepository](https://github.com/domingogallardo/mads-todolist-inicial/issues/1)
 - [ ] [Crear acciones, vistas y métodos de servicio para el registro de un nuevo usuario](https://github.com/domingogallardo/mads-todolist-inicial/issues/2)
+

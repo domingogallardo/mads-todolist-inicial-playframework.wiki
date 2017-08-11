@@ -36,8 +36,7 @@ Un futura página permitirá actualizar los datos anteriores, junto con otros da
 
 ### Issues
 
-- [ ] [#1]() - Crear proyecto
-- [ ] [#2]() - Crear modelo JPA Usuario y UsuarioRepository
-- [ ] [#3]() - Crear controller y vista de registro
-- [ ] [#4]() - Crear controller y vista de login
-- [ ] [#5]() - Crear autenticación
+- [ ] [#1]() - Crear modelo JPA Usuario y UsuarioRepository
+- [ ] [#2]() - Crear controller y vista de registro
+- [ ] [#3]() - Crear controller y vista de login
+- [ ] [#4]() - Crear autenticación

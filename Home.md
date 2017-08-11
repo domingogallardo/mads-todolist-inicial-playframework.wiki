@@ -8,6 +8,3 @@
 
 ## Historias terminadas
 
-|Terminadas|
-|-------|
-||

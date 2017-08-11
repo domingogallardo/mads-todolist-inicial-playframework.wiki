@@ -1,4 +1,4 @@
-## Historias de usuario SGT pendientes
+## Historias SGT pendientes
 
 |Pendientes|
 |-------|

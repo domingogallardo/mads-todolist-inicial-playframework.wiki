@@ -1,6 +1,6 @@
-## Historias pendientes
+## Historias de usuario SGT pendientes
 
-|Historias de usuario SGT (Sistema de Gestión de Tareas)|
+|Pendientes|
 |-------|
 |[SGT1 Login de usuario](https://github.com/domingogallardo/mads-todolist-inicial/wiki/SGT1-Login-de-usuario): Como usuario registrarme y logearme para poder entrar a páginas restringidas sólo para mi. |
 |**Creación y edición de tareas de un usuario**: Como usuario crear, editar (cambiar el nombre y descripción), borrar y visualizar mis tareas. |

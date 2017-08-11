@@ -7,3 +7,6 @@
 |**Creación de equipos**: Como usuario crear equipos y asignarse al equipo como administrador para poder gestionarlo. |
 
 ## Historias terminadas
+
+|Terminadas|
+|-------|

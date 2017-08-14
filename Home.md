@@ -4,6 +4,7 @@
 |-------|
 |**Creación y edición de tareas de un usuario**: Como usuario crear, editar (cambiar el nombre y descripción), borrar y visualizar mis tareas. |
 |**Creación de equipos**: Como usuario crear equipos y asignarse al equipo como administrador para poder gestionarlo. |
+|**Actualización del perfil**: Como usuario actualizar los datos del perfil|
 
 |Terminadas|
 |-------|

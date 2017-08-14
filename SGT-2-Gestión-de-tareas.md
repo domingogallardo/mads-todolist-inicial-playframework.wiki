@@ -6,7 +6,16 @@ Como usuario registrado puedo añadir nuevas tareas, verlas en una lista, editar
 
 - Al logearse el usuario accederá directamente a su página de tareas: una tabla en la que verá su lista de tareas ordenadas por su orden de creación.
 - Una tarea consiste por ahora solamente en un título, un texto de no mucha longitud.
-- En la cabecera de la tabla habrá un símbolo `+` con un enlace para crear nuevas tareas. Pulsando ese enlace accederemos a una página en la que añadir el título de la tarea y confirmar. En esa página también se podrá cancelar y se volverá al listado de tareas.
+- En la página habrá un símbolo `+` con un enlace para crear nuevas tareas. Pulsando ese enlace accederemos a una página en la que añadir el título de la tarea y confirmar. En esa página también se podrá cancelar y se volverá al listado de tareas.
 - En cada tarea habrá un enlace para editar y otra para borrarla. 
     - El enlace de edición nos llevará a una página en la que podremos modificar su título. Podremos aceptar o cancelar y volveremos al listado.
     - El enlace de borrado mostrará una ventana de alerta para confirmar y si se confirma se borrará la tarea de la base de datos y se recargará la página.
+
+### Issues
+
+- Modelo de Tarea y TareaRepository básico
+- Servicio con métodos para listar, modificar y borrar tareas
+- Acción y vista para listar tareas
+- Acción y vista para modificar tarea
+- Acción y vista para borrar tarea
+

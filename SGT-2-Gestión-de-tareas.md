@@ -14,7 +14,7 @@ Como usuario registrado puedo añadir nuevas tareas, verlas en una lista, editar
 ### Issues
 
 - Modelo de Tarea y TareaRepository básico
-- Servicio con métodos para listar, modificar y borrar tareas
+- Métodos de servicio para listar, modificar y borrar tareas de usuarios
 - Acción y vista para listar tareas
 - Acción y vista para modificar tarea
 - Acción y vista para borrar tarea

@@ -15,7 +15,7 @@ Como usuario registrado puedo añadir nuevas tareas, verlas en una lista, editar
 
 - [Modelo de Tarea y TareaRepository básico](https://github.com/domingogallardo/mads-todolist-inicial/issues/9)
 - [Métodos de servicio para añadir y listar tareas de usuarios](https://github.com/domingogallardo/mads-todolist-inicial/issues/10)
-- [Métodos de servicio para modificar y borrar tareas de usuarios](https://github.com/domingogallardo/mads-todolist-inicial/issues/17)
 - [Acción y vista para listar tareas de un usuario](https://github.com/domingogallardo/mads-todolist-inicial/issues/11)
+- [Métodos de servicio para modificar y borrar tareas de usuarios](https://github.com/domingogallardo/mads-todolist-inicial/issues/17)
 - [Acción y vista para modificar tarea](https://github.com/domingogallardo/mads-todolist-inicial/issues/12)
 - [Acción y vista para borrar tarea](https://github.com/domingogallardo/mads-todolist-inicial/issues/13)

@@ -36,7 +36,7 @@ Un futura página permitirá actualizar los datos anteriores, junto con otros da
 
 ### Issues
 
-- [Crear proyecto, modelo JPA Usuario y UsuarioRepository](https://github.com/domingogallardo/mads-todolist-inicial/issues/1)
-- [Crear acciones, vistas y métodos de servicio para el registro de un nuevo usuario](https://github.com/domingogallardo/mads-todolist-inicial/issues/2)
-- [Login de usuarios registrados](https://github.com/domingogallardo/mads-todolist-inicial/issues/3)
-- [Autenticación](https://github.com/domingogallardo/mads-todolist-inicial/issues/4)
+- [x] [Crear proyecto, modelo JPA Usuario y UsuarioRepository](https://github.com/domingogallardo/mads-todolist-inicial/issues/1)
+- [x] [Crear acciones, vistas y métodos de servicio para el registro de un nuevo usuario](https://github.com/domingogallardo/mads-todolist-inicial/issues/2)
+- [x] [Login de usuarios registrados](https://github.com/domingogallardo/mads-todolist-inicial/issues/3)
+- [x] [Autenticación](https://github.com/domingogallardo/mads-todolist-inicial/issues/4)
